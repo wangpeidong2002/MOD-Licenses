@@ -35,6 +35,13 @@
       "enabled": true,
       "expiresOn": null,
       "features": ["*"]
+    },
+    {
+      "machineHash": "SHA256:301614D77843F0BB60CC63BE9F379B58EA41A9B8FF80D51C612770297ACCFA25",
+      "customer": "小丽",
+      "enabled": true,
+      "expiresOn": null,
+      "features": ["*"]
     }
   ]
 }
