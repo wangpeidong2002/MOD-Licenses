@@ -49,6 +49,13 @@
       "enabled": true,
       "expiresOn": null,
       "features": ["*"]
+    },
+    {
+      "machineHash": "SHA256:F4CE553B0745BF5F0591033BEDEC29F0C9F16B7E1D31E7FF154FA8E70A3B4BD5",
+      "customer": "余勋明",
+      "enabled": true,
+      "expiresOn": null,
+      "features": ["*"]
     }
   ]
 }
