@@ -42,6 +42,13 @@
       "enabled": true,
       "expiresOn": null,
       "features": ["*"]
+    },
+    {
+      "machineHash": "SHA256:ACA55082436A576343FD6413881451B5D6F183F05193CE321C136639A0F9D270",
+      "customer": "程学文",
+      "enabled": true,
+      "expiresOn": null,
+      "features": ["*"]
     }
   ]
 }
